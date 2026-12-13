@@ -126,3 +126,7 @@ Deploy inline via conector Vercel (`create_deployment`, target production, name 
 - Chips de formação/experiência mantidos (removido só o chip duplicado "Aula teste grátis"); linha de trajetória e seletor "Quero aprender:" mantidos. Foto/globo/paleta/fontes/animações intactos; H1 com text-wrap:balance, lead text-wrap:pretty.
 - Traduções naturais ES/EN/PL/IT das 8 strings novas nos lang-*.json (ex.: EN "The world speaks many languages. / So can you."). Demais secções intactas.
 - Publicado e verificado 200 em / e nos 4 lang-*.json, copy nova presente no HTML/JSON servidos.
+
+## GitHub + Vercel 2026-12-13
+- Repositório privado: https://github.com/elbiogomes1717-hash/Kassia-Idiomas (branch main), conectado ao projeto Vercel kasia-idiomas existente; push na main publica em kasia-idiomas.vercel.app.
+- Imagens guardadas em `assets/*.b64` (o conector GitHub só aceita texto); o `vercel.json` descodifica-as no build para hero-kasia-blazer.webp, hero-kasia.jpg e portrait.jpg.
