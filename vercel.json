@@ -1,0 +1,5 @@
+{
+  "framework": null,
+  "buildCommand": "base64 -d assets/hero-kasia-blazer.webp.b64 > hero-kasia-blazer.webp && base64 -d assets/hero-kasia.jpg.b64 > hero-kasia.jpg && base64 -d assets/portrait.jpg.b64 > portrait.jpg",
+  "outputDirectory": "."
+}
