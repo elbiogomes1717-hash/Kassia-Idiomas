@@ -123,6 +123,16 @@ h2{font-size:clamp(1.8rem,4vw,2.4rem);margin:10px 0 12px}
 .cred li{list-style:none;padding:14px 0;border-bottom:1px solid var(--line)}
 .cred b{display:block;font-weight:600;margin-bottom:3px}
 .cred span{color:var(--mut);font-size:.96rem}
+
+/* services */
+.svc-sec{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.svcs{display:grid;gap:20px}
+@media(min-width:900px){.svcs{grid-template-columns:repeat(2,1fr)}}
+.svc{border:1px solid var(--line);border-top:3px solid var(--gold);padding:26px 26px 22px;background:var(--bg);display:flex;flex-direction:column}
+.svc h3{font-size:1.45rem;margin-bottom:8px}
+.svc p{color:var(--mut);font-size:.98rem;flex:1}
+.svc .pairs{margin:14px 0 18px;font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-d)}
+.svc a{font-weight:700;color:var(--navy);text-decoration:underline;text-underline-offset:4px}
 /* steps */
 .steps-sec{background:var(--navy);color:#fff}
 .steps-sec .sub{color:#B9C2D6}
@@ -239,7 +249,7 @@ footer{padding:28px 0 20px;color:var(--mut);font-size:.9rem}
 
 <header><div class="wrap nav">
 <a class="brand" href="#">Kasia Alvarenga<small>Aulas de idiomas online</small></a>
-<nav><a href="#idiomas">Idiomas</a><a href="#como-funciona">Como funciona</a><a href="#pacotes">Pacotes</a><a href="#teste">Teste de nível</a></nav>
+<nav><a href="#idiomas">Idiomas</a><a href="#servicos">Serviços</a><a href="#como-funciona">Como funciona</a><a href="#pacotes">Pacotes</a><a href="#teste">Teste de nível</a></nav>
 <div class="langsel" role="group" aria-label="Language"><button type="button" data-lang="pt">PT</button><button type="button" data-lang="es">ES</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="pl">PL</button><button type="button" data-lang="it">IT</button></div><a class="btn small" href="#agendar">Aula teste grátis</a>
 </div></header>
 
@@ -306,6 +316,21 @@ footer{padding:28px 0 20px;color:var(--mut);font-size:.9rem}
 <li><b>Experiência em multinacionais</b><span>Contabilista sénior trabalhando em espanhol, português e inglês com mercados da Europa, América Latina e Estados Unidos.</span></li>
 <li><b>Recrutadora internacional desde 2024</b><span>Recruta trabalhadores da América Latina, incluindo o Brasil, para empresas na Polônia.</span></li>
 </ul>
+</div></section>
+
+
+<section class="svc-sec" id="servicos"><div class="wrap">
+<div class="sec-head">
+<p class="eyebrow">Outros serviços</p>
+<h2>Além das aulas: tradução, interpretação e carreira</h2>
+<p class="sub">A Kasia também trabalha com empresas e profissionais que precisam do idioma certo, sem erros e sem atrasos. Peça um orçamento pelo WhatsApp e receba prazo e valor antes de confirmar.</p>
+</div>
+<div class="svcs">
+<div class="svc"><h3>Tradução de documentos</h3><p>Currículos, contratos, e-mails comerciais, sites e documentos do dia a dia, traduzidos por quem domina os dois lados da conversa. Experiência com hospitais, tribunais e escolas no Reino Unido.</p><p class="pairs">Polaco · Espanhol · Português · Inglês</p><a target="_blank" rel="noopener" href="https://wa.me/48694015625?text=Ol%C3%A1%20Kasia%21%20Preciso%20de%20uma%20tradu%C3%A7%C3%A3o.%20Pode%20me%20passar%20um%20or%C3%A7amento%3F">Pedir orçamento pelo WhatsApp</a></div>
+<div class="svc"><h3>Interpretação online</h3><p>Acompanhamento ao vivo em videochamada para reuniões, entrevistas de emprego, consultas e conversas importantes com empresas no exterior. Você fala português, ela resolve o resto.</p><p class="pairs">Reuniões · Entrevistas · Consultas</p><a target="_blank" rel="noopener" href="https://wa.me/48694015625?text=Ol%C3%A1%20Kasia%21%20Preciso%20de%20interpreta%C3%A7%C3%A3o%20online.%20Pode%20me%20passar%20um%20or%C3%A7amento%3F">Pedir orçamento pelo WhatsApp</a></div>
+<div class="svc"><h3>Revisão e correção de textos</h3><p>E-mails, propostas, apresentações e textos profissionais revisados para soarem naturais e corretos — como escritos por um nativo.</p><p class="pairs">Espanhol · Português · Inglês · Polaco</p><a target="_blank" rel="noopener" href="https://wa.me/48694015625?text=Ol%C3%A1%20Kasia%21%20Preciso%20de%20revis%C3%A3o%20de%20um%20texto.%20Pode%20me%20passar%20um%20or%C3%A7amento%3F">Pedir orçamento pelo WhatsApp</a></div>
+<div class="svc"><h3>Currículo e preparação para entrevista</h3><p>Como recrutadora internacional, a Kasia sabe o que as empresas europeias procuram. Revisão do seu currículo e simulação de entrevista no idioma da vaga.</p><p class="pairs">Polônia · Espanha · Europa</p><a target="_blank" rel="noopener" href="https://wa.me/48694015625?text=Ol%C3%A1%20Kasia%21%20Quero%20preparar%20meu%20curr%C3%ADculo%20e%20entrevista%20para%20trabalhar%20no%20exterior.%20Pode%20me%20ajudar%3F">Pedir orçamento pelo WhatsApp</a></div>
+</div>
 </div></section>
 
 <section class="steps-sec" id="como-funciona"><div class="wrap">
